@@ -694,6 +694,16 @@
     ]
   },
   {
+    "url": "https://github.com/Tencent/WePocketModel",
+    "title": "WePocketModel (Tencent WeChat)",
+    "description": "Apache-2.0 unified 4B/2B multimodal family: one checkpoint produces retrieval embeddings, text generation and typed decisions; report arXiv 2611.27365 (vendor-reported).",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-x"
+    ]
+  },
+  {
     "url": "https://github.com/JoshuaSP/open-jev",
     "title": "open-jev",
     "description": ", Typed JSON inference with DiffusionGemma: fixed JSON, parallel decisions. [![Code](https://img.shields.io/github/stars/JoshuaSP/open-jev?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/JoshuaSP/open-jev)",

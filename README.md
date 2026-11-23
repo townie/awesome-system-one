@@ -140,6 +140,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [litjev](https://github.com/zhengxuyu/litjev) — Independent Qwen reproduction serving /v1/systemone with Choice/Score/Noul + MMLU-Pro.
 - [Open Jev (intikhab49)](https://github.com/intikhab49/open-jev-typed-decision-engine) — A 150M encoder trained to answer typed questions in one pass, with the training notebook written to run on a free GPU.
 - [solar-mini4-jev](https://github.com/hunkim/solar-mini4-jev) — A drop-in wrapper that exposes Upstage \\Solar Mini4\\ through the TypeSafe Jev System One API shape.
+- [WePocketModel (Tencent WeChat)](https://github.com/Tencent/WePocketModel) — Apache-2.0 unified 4B/2B multimodal family: one checkpoint produces retrieval embeddings, text generation and typed decisions; report arXiv 2611.27365 (vendor-reported).
 - [open-jev](https://github.com/JoshuaSP/open-jev) — , Typed JSON inference with DiffusionGemma: fixed JSON, parallel decisions. [![Code](https://img.shields.io/github/stars/JoshuaSP/open-jev?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/JoshuaSP/open-jev)
 - [OpenJevPro](https://github.com/zhangcy122/OpenJev) — Asks an Ollama or OpenAI-compatible model to write a likelihood score per candidate, then softmaxes them with a fixed temperature. PolyForm Noncommercial, not an open-source licence.
 - [system-one-open](https://github.com/mithalouni/system-one-open) — Open replica of TypeSafe Jev: typed calibrated decisions in one forward pass on Gemma 4 E2B / Gemma 3 270M (Modal).
