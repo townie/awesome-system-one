@@ -1471,6 +1471,16 @@
     ]
   },
   {
+    "url": "https://huggingface.co/simin-yuan/LightEmerge-Decide-0.8B",
+    "title": "LightEmerge-Decide-0.8B",
+    "description": "Apache-2.0 Qwen3.5-0.8B-based offline structured decision model (about 1.5 GB) returning scored answers with probabilities; vendor-reported results.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-x"
+    ]
+  },
+  {
     "url": "https://huggingface.co/baselabs/mammoth-1",
     "title": "Mammoth-1 (Baseten)",
     "description": "Baseten's 27B open decision model with typed Choice/Score/Noul outputs; Decision Index entry.",
@@ -1658,6 +1668,16 @@
     "subsection": "Models & weights",
     "sources": [
       "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/moeshawky/RockAndEgg-313M-v3",
+    "title": "RockAndEgg-313M-v3",
+    "description": "313M Qwen3-based non-generative System One-style model with a typed decision head for text classification and feature extraction.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-x"
     ]
   },
   {
@@ -9411,6 +9431,16 @@
     "subsection": "Papers",
     "sources": [
       "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.31533",
+    "title": "JevBench: Metamorphic Coherence Testing (paper)",
+    "description": "arXiv paper testing probability coherence of typed decision models with 50 metamorphic relations, without gold labels.",
+    "category": "Evals & papers",
+    "subsection": "Papers",
+    "sources": [
+      "seed-x"
     ]
   },
   {

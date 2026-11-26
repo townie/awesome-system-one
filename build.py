@@ -293,6 +293,9 @@ def parse_alternatives_html(path, entries):
             add(entries, url, urlparse(url).netloc, "", CAT_OS, source)
 
 SEEDS = [
+("https://huggingface.co/simin-yuan/LightEmerge-Decide-0.8B","LightEmerge-Decide-0.8B","Apache-2.0 Qwen3.5-0.8B-based offline structured decision model (about 1.5 GB) returning scored answers with probabilities; vendor-reported results.",CAT_OS,"seed-x"),
+("https://huggingface.co/moeshawky/RockAndEgg-313M-v3","RockAndEgg-313M-v3","313M Qwen3-based non-generative System One-style model with a typed decision head for text classification and feature extraction.",CAT_OS,"seed-x"),
+("https://arxiv.org/abs/2611.31533","JevBench: Metamorphic Coherence Testing (paper)","arXiv paper testing probability coherence of typed decision models with 50 metamorphic relations, without gold labels.",CAT_EVALS,"seed-x"),
 ("https://github.com/Tencent/WePocketModel","WePocketModel (Tencent WeChat)","Apache-2.0 unified 4B/2B multimodal family: one checkpoint produces retrieval embeddings, text generation and typed decisions; report arXiv 2611.27365 (vendor-reported).",CAT_OS,"seed-x"),
 ("https://huggingface.co/MeTask-Rain/MetaDecision-31B-Rain","MetaDecision 31B (MeTask-Rain)","Open-weights structured decision model on Gemma 4 31B: yes/no, pick-one and rubric-score decisions with probabilities; posted as #2 by Capability Score on JevBench (12 Nov 2026, self-reported).",CAT_OS,"seed-x"),
 ("https://github.com/bigrh0917/japanese-jev-release","japanese-jev (bigrh0917)","Unofficial Japanese decision model reproducing the System One approach: Qwen3 1.7B and 0.6B LoRA weights, eval sets and usage docs; per-option probabilities in one forward pass, runs on an 8 GB laptop GPU.",CAT_OS,"seed-x"),

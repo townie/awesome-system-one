@@ -217,6 +217,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [Laya](https://laya.convaiinnovations.com) — A 421M non-autoregressive System One decision engine with RLCD-trained calibrated probabilities and multilingual support.
 - [LFM2.5-2.6B-RLCD](https://huggingface.co/monotykamary/LFM2.5-2.6B-RLCD) — , RLCD-style fine-tune of Liquid AI's LFM2.5-2.6B for typed decisions. [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-8B5CF6?style=flat-square)](https://huggingface.co/monotykamary/LFM2.5-2.6B-RLCD)
 - [LFM2.5-350M-RLCD](https://huggingface.co/notnotsamuel/LFM2.5-350M-RLCD) — , 350M-parameter RLCD-style decision model, the smallest open attempt. [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-8B5CF6?style=flat-square)](https://huggingface.co/notnotsamuel/LFM2.5-350M-RLCD)
+- [LightEmerge-Decide-0.8B](https://huggingface.co/simin-yuan/LightEmerge-Decide-0.8B) — Apache-2.0 Qwen3.5-0.8B-based offline structured decision model (about 1.5 GB) returning scored answers with probabilities; vendor-reported results.
 - [Mammoth-1 (Baseten)](https://huggingface.co/baselabs/mammoth-1) — Baseten's 27B open decision model with typed Choice/Score/Noul outputs; Decision Index entry.
 - [MedDecider (lion-ai)](https://huggingface.co/collections/lion-ai/meddecider) — Medical decision models in 4B, 9B, 27B, and 31B sizes that return a probability per option; CC-BY-NC-4.0.
 - [MetaDecision 31B (MeTask-Rain)](https://huggingface.co/MeTask-Rain/MetaDecision-31B-Rain) — Open-weights structured decision model on Gemma 4 31B: yes/no, pick-one and rubric-score decisions with probabilities; posted as #2 by Capability Score on JevBench (12 Nov 2026, self-reported).
@@ -236,6 +237,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [Qev-2B](https://huggingface.co/AustinFu/Qev-2B) — Compact Qev decision weights with response distillation.
 - [Qev-4B](https://huggingface.co/AustinFu/Qev-4B) — Mid-size Qev decision weights on Qwen (Choice/Noul/Score).
 - [Qev-9B](https://huggingface.co/AustinFu/Qev-9B) — Largest published Qev decision checkpoint.
+- [RockAndEgg-313M-v3](https://huggingface.co/moeshawky/RockAndEgg-313M-v3) — 313M Qwen3-based non-generative System One-style model with a typed decision head for text classification and feature extraction.
 - [rsi-jev-v3.0-qwen3.5-2b](https://huggingface.co/shgao/rsi-jev-v3.0-qwen3.5-2b) — HF weights for RSI-Jev v3.0 on Qwen3.5-2B (typed decision head).
 - [sales-conversion-model-reinf-learning](https://huggingface.co/DeepMostInnovations/sales-conversion-model-reinf-learning) — sales-conversion-model-reinf-learning — System One / Jev related resource.
 - [Sarvam Prism (open weights)](https://huggingface.co/sarvamai/prism) — Apache-2.0 LoRA fine-tune of Sarvam 105B that returns calibrated per-option probabilities for noul, choice and score questions in one forward pass; also served by Sarvam's hosted /v2/systemone API. Self-reported 71.8 average across…
@@ -1058,6 +1060,7 @@ How these models are measured — including [JevBench](https://jevbench.dev/) �
 - [JEV-Star](https://arxiv.org/abs/2609.27331) — Fast, low-cost StarCraft II control with language-model planning + Jev.
 - [Jev-Style Visual Choice](https://arxiv.org/abs/2609.29283) — Study of Jev-style visual choice models from text decisions to pixels.
 - [JevAdvBench](https://arxiv.org/abs/2609.31142) — Benchmark and black-box attacks for RLCD / calibrated decision models.
+- [JevBench: Metamorphic Coherence Testing (paper)](https://arxiv.org/abs/2611.31533) — arXiv paper testing probability coherence of typed decision models with 50 metamorphic relations, without gold labels.
 - [JevOut](https://arxiv.org/abs/2609.30243) — Natural context can flip decision models — polarity/context robustness study.
 - [JEVQA](https://arxiv.org/abs/2609.24395) — Video quality from metadata/bitstream/pixels with a general-purpose decision model.
 - [JevSoup](https://arxiv.org/abs/2609.30922) — System-One routing for training-free LoRA composition.
