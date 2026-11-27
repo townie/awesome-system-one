@@ -8769,6 +8769,16 @@
     ]
   },
   {
+    "url": "https://llmreference.com/decision-models",
+    "title": "Decision model leaderboard (LLM Reference)",
+    "description": "Catalog of 36 public decision models with JEV Decision Index (0.2.1) scores where seeded, plus labeled JevBench public-231 or ClaimBench rows; catalog order, not a rank.",
+    "category": "Evals & papers",
+    "subsection": "Typed-decision benchmarks",
+    "sources": [
+      "seed-x"
+    ]
+  },
+  {
     "url": "https://huggingface.co/datasets/akhilaaa3/decision-bench",
     "title": "DecisionBench",
     "description": "Public typed-decision eval set used with Jev-Omni (scenarios → questions with option probabilities).",
