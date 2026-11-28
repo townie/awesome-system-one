@@ -182,6 +182,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [Amos 1](https://amos.scira.ai) — Open-weight decision models (0.5B to 27B, Apache-2.0) that read text, JSON or photos and answer each typed question with a probability; weights and a local server are in the mukaddamzaid/amos-1 Hugging Face repos.
 - [AutoTrust-JEV-27B v1.1](https://huggingface.co/autotrust/AutoTrust-JEV-27B-v1.1) — Updated AutoTrust 27B integrated System 1/2 decision checkpoint.
 - [bit-jev-2b-distilled](https://huggingface.co/jinghao1632/bit-jev-2b-distilled) — Distilled 2B open Jev-style decision weights.
+- [Bosun v3.1 1.7B](https://huggingface.co/Hanno-Labs/bosun-v3.1-1.7b) — Apache-2.0 typed-decision LoRA on Qwen3-1.7B (Clause Logic / Hanno Labs): choice, score and noul via stable decision slots (up to 255 options). Authors report 84.90% accuracy on held-out DecisionBench rows from seen task families, not OOD.
 - [BranchOne](https://huggingface.co/ndemirdemir/BranchOne) — Apache-2.0 decision model on Qwen3.5-0.8B with LoRA plus a scoring head; scores 2-150 supplied choices from text and an optional image.
 - [Clairic (Cloudflare)](https://huggingface.co/Cloudflare/clairic) — 27B multimodal open model (Qwen3.8-27B fine-tune) for typed structured extraction from text and images; Clef sibling; Apache-2.0.
 - [Clara-1 (Saanora)](https://huggingface.co/Saanora/clara-1) — Apache-2.0 open-weight decision model (4B finetune) returning a probability per option; GGUF builds included.
@@ -206,6 +207,8 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [jebadiah-4b-v2](https://huggingface.co/frontier-infra/jebadiah-4b-v2) — Jebadiah 4B v2 open decision weights (Apache-2.0); smaller sibling of the v2 family.
 - [jebadiah-9b-v2](https://huggingface.co/frontier-infra/jebadiah-9b-v2) — Jebadiah 9B v2 open System One weights (Qwen3.5-9B chat base); default local /v1/systemone model.
 - [Jeeves (weights)](https://huggingface.co/PostHog/jeeves) — HF weights for PostHog Jeeves 9B (fused LoRA, pointer head, temperature, diffusion drafters).
+- [Jeff-1.1-Large](https://huggingface.co/jgeuter/Jeff-1.1-Large) — CC-BY-NC-4.0 Jev-style model on Gemma 4 31B with a merged LoRA and a small decision head; optional short reasoning when confidence is low (off by default). Authors report 89.0 OpenDecisions Capability in one pass. Serving: j-geuter/Jeff.
+- [JEV Multimodal Qwen3.5-4B (ZeeoRe)](https://huggingface.co/ZeeoRe/jev-multimodal-qwen3.5-4b) — Apache-2.0 Laya-style 4B checkpoint for text, images and visual-only video: choice, noul, score, and a single referred-object box, with no answer tokens.
 - [JEV-27B (AutoTrust)](https://huggingface.co/autotrust/JEV-27B) — Apache-2.0 Qwen3.8-27B decision model serving System 1 typed probs + System 2 generation from one weights set.
 - [JEV-9B (AutoTrust)](https://huggingface.co/autotrust/JEV-9B) — Smaller AutoTrust open integrated System 1/2 decision model.
 - [jevling-2b-v0.1](https://huggingface.co/BricksDisplay/jevling-2b-v0.1) — Open 2B Jevling typed-decision checkpoint (text-classification head).
@@ -215,6 +218,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [karpo-decision-31B (MachinePulseAI)](https://huggingface.co/MachinePulseAI/karpo-decision-31B) — Apache-2.0 text-only Gemma-4-31B-it fine-tune with a linear readout (up to 255 options, 32k context) answering choice, noul and score questions in one pass; vendor-reported 75.05 chance-corrected public Decision Index 0.3; probabilities…
 - [KnowLine-Decision (EMLab)](https://modelscope.ai/collections/EMLab/KnowLine-Decision) — EMLab's seven open-weight decision models (0.8B to 31B dense plus two MoE) for RAG, agents and enterprise workflows, served through a Jev-compatible API; weights Apache-2.0, serving code MIT; self-reported 71.86 on Jev Decision Index…
 - [Laya](https://laya.convaiinnovations.com) — A 421M non-autoregressive System One decision engine with RLCD-trained calibrated probabilities and multilingual support.
+- [Lev-3B (Cisco / Splunk)](https://huggingface.co/cisco-ai/lev-3b) — Apache-2.0 3B log-analysis decision model on Granite-4.1-3B-Base with a trained pointer head; no answer text. Training code: splunk/lev. Authors report anomaly-detection and ATT&CK parent-technique results in arXiv 2610.38915.
 - [LFM2.5-2.6B-RLCD](https://huggingface.co/monotykamary/LFM2.5-2.6B-RLCD) — , RLCD-style fine-tune of Liquid AI's LFM2.5-2.6B for typed decisions. [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-8B5CF6?style=flat-square)](https://huggingface.co/monotykamary/LFM2.5-2.6B-RLCD)
 - [LFM2.5-350M-RLCD](https://huggingface.co/notnotsamuel/LFM2.5-350M-RLCD) — , 350M-parameter RLCD-style decision model, the smallest open attempt. [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-8B5CF6?style=flat-square)](https://huggingface.co/notnotsamuel/LFM2.5-350M-RLCD)
 - [LightEmerge-Decide-0.8B](https://huggingface.co/simin-yuan/LightEmerge-Decide-0.8B) — Apache-2.0 Qwen3.5-0.8B-based offline structured decision model (about 1.5 GB) returning scored answers with probabilities; vendor-reported results.
@@ -230,6 +234,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [Open-Jev-2B](https://huggingface.co/ZefanCai/Open-Jev-2B) — LoRA + decision head on Qwen3.5-2B for Choice/Score/Noul; Apache-2.0 weights for Zefan-Cai/Open-Jev.
 - [Open-Jev-9B](https://huggingface.co/ZefanCai/Open-Jev-9B) — LoRA + decision head on Qwen3.5-9B for Choice/Score/Noul; Apache-2.0 weights for Zefan-Cai/Open-Jev.
 - [open-jev-deberta-v3-large](https://huggingface.co/com-kotobalabs/open-jev-deberta-v3-large) — DeBERTa-v3-large Jev-shaped Choice/Score/Noul model from kotoba-lang/typed-decisions; public-gold training.
+- [OpenDecision-Large (Tokz Labs)](https://huggingface.co/Tokz-labs/OpenDecision-Large) — Apache-2.0 434M encoder that returns a probability for every caller-defined option (cross-encoder; a packed variant is cheaper). Code: tokz-labs/OpenDecision. Authors report macro-F1 averages on a public classification suite.
 - [OpenJev (weights)](https://huggingface.co/openjev/openjev) — HF decision-model checkpoint for OpenJev; zero-shot classification / calibrated option probabilities; CC-BY-NC-4.0.
 - [openjev-FP8](https://huggingface.co/openjev/openjev-FP8) — FP8 quantized OpenJev weights (~29 GB) for single-GPU serving.
 - [pplx-decider-v1.3 (Perplexity)](https://huggingface.co/perplexity-ai/pplx-decider-v1.3) — Perplexity's Apache-2.0 multimodal decision model on Qwen3.8-27B (plus a 4B Flash variant): typed probabilities for noul, choice and score questions, with a new locate feature for verbatim spans; also on OpenRouter and the Perplexity…
@@ -253,6 +258,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [THX-01](https://huggingface.co/doofz/THX-01) — Tiny 322M open-weight decision model with a hosted API.
 - [Torchcast Decision 31B](https://huggingface.co/torchcast-ai/torchcast-decision-31b) — Full fine-tune of Gemma 4 31B returning noul, choice and score distributions through a TypeSafe-compatible API; hybrid bidirectional global attention.
 - [Trio-Spark DI](https://huggingface.co/MachineFi/Trio-Spark-DI) — Gated 9B research checkpoint (GGUF, CC BY-NC 4.0) with a deterministic llama.cpp /v1/systemone server for Choice, Noul and Score; self-run 56.74 on the public Decision Index 0.3 suite.
+- [Turion Jev 31B](https://huggingface.co/turion-ai/turion-jev-31b) — Apache-2.0 Gemma 4 31B-it decision model: choice, yes/no and 0-5 score questions with per-option probabilities in one pass. Also 9B/4B/2B/0.8B checkpoints. Maintainers report Decision Index 0.4.1 Full 70.47 on private tests (19 Nov 2026).
 - [venn-1](https://huggingface.co/markrussinovich/venn-1) — Venn's 3.15 MB generic decision head over google/embeddinggemma-2 (research preview).
 - [vev-4b](https://huggingface.co/CountingSheep/vev-4b) — Open 4B vision-capable typed-decision weights for vev.
 - [vev-9b](https://huggingface.co/CountingSheep/vev-9b) — Open 9B vision-capable typed-decision weights for vev.
@@ -261,6 +267,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 
 ### Runtimes, ports & servers
 
+- [vllm-jev](https://github.com/mode-io/vllm-jev) — Apache-2.0 native vLLM serving for Jev-style decision models on Linux and Apple Silicon (experimental Windows CPU), with shared-prefix reuse for prefill.
 - [Laya Node Runtime](https://github.com/receptron/laya) — 195 stars — A Node.js and TypeScript runtime for the open Laya JEV-compatible decision model. [Source](https://github.com/receptron/laya/blob/6478649e723122ca24bbf5fb69ed1010023c9750/src/laya.ts)
 - [djev-run](https://github.com/taeold/djev-run) — Serves DiffusionGemma-Jev behind a compatible API on Cloud Run, with a small game demo on top.
 - [openjev-sglang](https://github.com/ekzhang/openjev-sglang) — Implements a Jev-shaped HTTP decision API using Qwen and SGLang; independent model behavior and unspecified code licensing. Project guide.
@@ -273,6 +280,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [open-jev](https://github.com/nico-martin/open-jev) — Runs independent Kev and DeBERTa typed-decision models locally through Transformers.js, with browser WebGPU/WASM support; does not use official Jev weights. Project guide.
 - [layaForWeb](https://github.com/vishalmysore/layaForWeb) — Runs the 421M-parameter Laya decision model entirely in the browser (ONNX int8 on WebGPU/WASM): text plus typed questions in, probabilities and a confidence score out.
 - [cygnet-recipe](https://github.com/blockbrain-ai/cygnet-recipe) — Frozen Gemma-4-12B-it typed decisions via one-token option-letter readout on stock vLLM (JevBench package).
+- [Jeff (serving)](https://github.com/j-geuter/Jeff) — Apache-2.0 self-hosted server and training code for the Jeff family (Gemma and Qwen backbones): System One request format as used by JevBench, Docker, and optional reasoning.
 - [tinyjev](https://github.com/ankit-aglawe/tinyjev) — Tiny offline Jev-like Choice/Score/Noul model (MLX or PyTorch) with calibrated probs; System One compatible.
 - [open-spark-jev](https://github.com/abhishek085/open-spark-jev) — Local decision models on Qwen3 sized for NVIDIA DGX Spark.
 - [Kev (arjun988)](https://github.com/arjun988/Kev) — Open System One decision engine (choice/score/noul) self-hosted via Ollama or any OpenAI-compatible model; Apache-2.0. Distinct from jaredpalmer/kev.
@@ -280,6 +288,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [JimmyJenk](https://github.com/hayriyigit/JimmyJenk) — Local harness for Jev-style System One decisions from any LLM logprobs; vLLM + llama.cpp backends.
 - [vllm-mammoth](https://github.com/reaxlabs/vllm-mammoth) — vLLM plugin that serves baselabs/mammoth-1 on /v1/systemone with its trained block-bidirectional mask, prompt and readout.
 - [d1-2B OptiQ 4-bit (MLX)](https://huggingface.co/mlx-community/d1-2B-OptiQ-4bit) — 4-bit MLX build of Liquid AI's d1-2B for Apple silicon (1.7 GB); authors report 0.641 on Typed Decisions vs 0.637 for the original weights.
+- [d3-flash (vLLM Semantic Router)](https://huggingface.co/vllm-sr/d3-flash) — Apache-2.0 8.39B multimodal Decision 3.0 model (text or JSON, images and video): choice, yes/no and score probabilities in one call; smaller sibling of d3-ultra.
 - [Jebadiah collection](https://huggingface.co/collections/frontier-infra/jebadiah-open-system-one-decision-models-6ab80765ddd3fa0b3eba5213) — HF collection of Jebadiah bf16, GGUF, and MLX System One decision models.
 - [jebadiah-9b-v2-GGUF](https://huggingface.co/frontier-infra/jebadiah-9b-v2-GGUF) — Official GGUF builds of Jebadiah 9B v2 for llama.cpp / LM Studio.
 - [Jev-Style-0.8B-Decision-v3](https://huggingface.co/chaoliangUNSW/Jev-Style-0.8B-Decision-v3) — Open 0.8B decision weights (default jev-style release); 64.1% JevBench public; MLX/GGUF.
@@ -306,6 +315,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [PocketJev](https://github.com/NullPo-jp/PocketJev) — SwiftUI on-device multiple-choice tool reading next-token logits on iPhone.
 - [syn](https://github.com/b0bleet/syn) — Open Jev-compatible System One API: typed Noul/Choice/Score from next-token probs in one pass; typesafe-sdk compatible.
 - [Build Your Own JEV Locally: Run a 100% Private AI Agent on Your Machine](https://medium.com/coding-nexus/build-your-own-jev-locally-run-a-100-private-ai-agent-on-your-machine-bb98126d394a) — Despite the title, this does not run Jev. It builds a Jev-like decision engine from an open LLM using constrained next-token scoring.
+- [EO-Jev](https://huggingface.co/mx297/EO-Jev) — Apache-2.0 Earth-observation decision model: d3-flash (8.4B) with merged LoRA adapters for satellite and aerial images; probabilities in one pass. Code: mbzuai-oryx/EO-Jev. Authors report gains on held-out EO settings (arXiv 2611.03371).
 - [Granite Switch 4.1 8B (IBM)](https://huggingface.co/ibm-granite/granite-switch-4.1-8b) — IBM's modular Granite 4.1 model with a Decision aLoRA adapter (state + labelled options to a probability distribution in one pass), updated in 4.1.1; Apache-2.0.
 - [Kev family release](https://github.com/jaredpalmer/kev/releases/tag/kev-family) — Packaged Kev-0.8B / 4B / 9B adapters + heads on Qwen3.5 with locked-test numbers and checksums.
 - [openjev (AlexWortega)](https://huggingface.co/AlexWortega/openjev) — Qwen3.5 NLI/cross-encoder Jev-style models (0.8B–4B, MoE) with typed-decision adapter and public JevBench numbers.
@@ -497,6 +507,7 @@ Apps, demos, and TypeSafe cookbooks/patterns grouped by decision shape.
 - [typesafe-adblock](https://github.com/realZachi/typesafe-adblock) — `Open source` · `Free source build` · `BYOK`. Experimental Chrome extension that asks Jev whether heuristically selected DOM elements are ads, then removes or highlights matches. Project guide.
 - [jev-kit](https://github.com/jonathanavis96/jev-kit) — Everything you need to run TypeSafe's Jev with Claude Code: a tool-call guard, tier guard, file search, browser agent, review, belay, compaction and installers.
 - [Jev Desktop](https://github.com/yikangy873-gif/jev-desktop) — Adds a bounded decision loop to Codex Computer Use for browser tabs and native macOS apps.
+- [jev-ui-test](https://github.com/buer2233/jev-ui-test) — MIT computer-use UI test framework that scores candidate on-screen elements with a Jev decision model instead of generating the next action; pytest plus Allure, with a one-line case format.
 - [jev-paint](https://github.com/achimala/jev-paint) — Requires Python 3.9+ and a modern browser with module workers and OffscreenCanvas (current Chrome, Edge, Firefox, or Safari). No packages, build step, or Node installation needed.
 - [vibecheck](https://github.com/RafalWilinski/vibecheck) — `Source unverified` · `Pricing unverified` · `BYOK`. Chrome extension that uses Jev to score draft X posts and display a verdict, with optional OpenAI media descriptions. Project guide.
 - [Live Jev](https://github.com/okinaaudio/live-jev) — `Open source` · `Free source build` · `BYOK`. Early macOS Ableton Live controller: hotkey bar + TypeSafe Jev picks typed mixer/device actions from short EN/JP phrases. Project guide.
@@ -818,6 +829,9 @@ Explainers, launch coverage, TypeSafe concept pages, and background reading.
 - [Current models](https://docs.typesafe.ai/models) — Find model versions, moving aliases, supported inputs, pricing, and current limits.
 - [d1.2 and d1.2-ultra (Liquid AI)](https://liquid.ai/blog/d1-2) — Liquid's hosted-API omnimodal decision models adding audio input and five new tasks (read value, spans, boxes, number estimate, multi-select); vendor-reported 75 on the Artificial Analysis Decision Index v2.1.
 - [Decider 1.1 (meraGPT)](https://meragpt.com/blog/introducing-decider-1-1) — Hosted decision model update: image input, 32k-token requests, up to 255 options, and abstention ("I don't know"); vendor-reported When2Call 42 to 77.9 at $0.04 per million input tokens.
+- [Decision Models in Hugging Face](https://huggingface.co/blog/decision) — Official Hugging Face blog (10 Nov 2026) on the decision-model interface (choice, score, noul) and Transformers support via DecisionPipeline, AutoModelForDecision and DecisionConfig.
+- [DecisionBench and Bosun v3.1 (Hanno Labs)](https://huggingface.co/blog/Hanno-Labs/decisionbench-bosun-v3-1) — Hanno Labs post introducing their DecisionBench suite, Bosun v3.1 open decision models, and a Jev-compatible server; results are author-reported on held-out rows from seen task families.
+- [DecisionFormer (blog)](https://huggingface.co/blog/FrontiersMind/decisionformer) — FrontiersMind post (26 Oct 2026) announcing DecisionFormer, an Apache-2.0 library to fine-tune, load and serve calibrated one-pass decision models (full, LoRA or QLoRA).
 - [Decoding Jev](https://navinpai.github.io/decoding-jev) — Independent walkthrough of architecture, inference, and RLCD evidence status.
 - [Deterministic Text-to-SQL with Jev and AST](https://zenn.dev/snaga/articles/2026-10-25-deterministic-text-to-sql-jev-ast) — Japanese write-up of a Text-to-SQL prototype that uses Jev decisions plus an AST instead of generated SQL.
 - [Founder launch thread on X](https://x.com/CompleteSkeptic/status/2099925682726002904) — , Diogo Almeida's thread arguing RLCD decision models reach economic value before chat models do.…
@@ -992,6 +1006,7 @@ How these models are measured — including [JevBench](https://jevbench.dev/) �
 - [An early-access test of TypeSafe's Jev: calibrated judgments for half a cent](https://lindfors.no/blog/a-first-look-at-typesafes-jev) — The best independent test found: 24 Norwegian documents on one pinned model version, opening with a case the model got wrong while correctly reporting low confidence.
 - [Classifying Emails with Jev and the OpenAI Decisions API](https://builders.abnormal.ai/p/classifying-emails-with-jev-and-the) — Abnormal AI benchmark of 40 models (Jev, OpenAI Decisions, 34 open decision models, frontier LLMs) on email classification calibration.
 - [Decision model leaderboard (LLM Reference)](https://llmreference.com/decision-models) — Catalog of 36 public decision models with JEV Decision Index (0.2.1) scores where seeded, plus labeled JevBench public-231 or ClaimBench rows; catalog order, not a rank.
+- [DecisionBank](https://huggingface.co/datasets/jgeuter/DecisionBank) — Mixed-license training set of 624,517 Jev-style decisions with per-option target probabilities (261,561-row subset used for Jeff-1.1).
 - [DecisionBench](https://huggingface.co/datasets/akhilaaa3/decision-bench) — Public typed-decision eval set used with Jev-Omni (scenarios → questions with option probabilities).
 - [DecisionEval](https://decisioneval.dev) — Independent decision-model directory + frozen 2,000-decision benchmark with accuracy, Brier, ECE and project catalog.
 - [DecisionEval: open models](https://decisioneval.dev/built-with/open-models) — DecisionEval catalog of open reimplementations of decision models (updated 2026-09-28).
@@ -1011,6 +1026,7 @@ How these models are measured — including [JevBench](https://jevbench.dev/) �
 - [jevbench.github.io](https://jevbench.github.io) — Leaderboard and reports for the JevBench coherence/stability suite.
 - [JevOCRBench](https://huggingface.co/datasets/openbmb/JevOCRBench) — OpenBMB benchmark for OCR region correctness decisions across several OCR parsers.
 - [Near Here event validation](https://nearhere.events/blog/typesafe-jev-mistral-gemini-event-validation) — The only three-way head-to-head found, with each model's prompt tuned separately and the scope limited to one task rather than a general ranking.
+- [OpenDecisions](https://huggingface.co/datasets/jgeuter/OpenDecisions) — CC-BY-SA-4.0 validation set of 2,352 Jev-style choice, yes/no and score decisions, composed like JevBench v1.6 but with no JevBench items; includes a Capability scorer. Not for training.
 - [RLCDAlignBench (dataset)](https://huggingface.co/datasets/sumleo/RLCDAlignBench) — Cached Jev responses and detection instances for RLCDAlignBench.
 - [s1mb-dataset](https://huggingface.co/datasets/hotchpotch/s1mb-dataset) — S1MB evaluation-only test split (14k cases / 26k judgments).
 - [s1mb-result](https://huggingface.co/datasets/hotchpotch/s1mb-result) — Published S1MB leaderboard results snapshot (23 models, 2026-09-30).
@@ -1044,6 +1060,7 @@ How these models are measured — including [JevBench](https://jevbench.dev/) �
 - [DSPy](https://arxiv.org/abs/2310.03714) — , "Compiling Declarative Language Model Calls into Self-Improving Pipelines". Typed signatures compiled into prompts, named on the HN thread as the fair comparison for Jev's typed question interface. ![ICLR…
 - [EDU-Jev](https://arxiv.org/abs/2610.41079) — Training System-One decision models for education.
 - [Entity Matching using Decision Models](https://arxiv.org/abs/2610.34626) — Six decision models evaluated zero-shot on eight entity-matching benchmarks against fine-tuned PLMs and generative LLMs.
+- [EO-Jev (paper)](https://arxiv.org/abs/2611.03371) — Paper behind EO-Jev: adapting a multimodal decision model to Earth observation, with calibrated probabilities over candidate answers in one forward pass.
 - [Evaluating and Benchmarking the System One Model Jev](https://arxiv.org/abs/2609.37647) — Independent benchmark evaluation of TypeSafe Jev as a System One model.
 - [Flide: Accelerating Decision Inference with Exact State Forking](https://arxiv.org/abs/2610.42148) — Paper on Flide, a serving engine that forks a shared state into many typed questions in one pass for Jev-style decision models.
 - [Generative or Discriminative?](https://arxiv.org/abs/2506.12181) — , "Revisiting Text Classification in the Era of Transformers". Controlled comparison of encoder, autoregressive and diffusion classifiers over fixed label sets on accuracy, calibration and ordinality. ![EMNLP…
@@ -1082,13 +1099,16 @@ How these models are measured — including [JevBench](https://jevbench.dev/) �
 - [monoBERT](https://arxiv.org/abs/1901.04085) — , "Passage Re-ranking with BERT". Landmark cross-encoder: pair in, one scalar relevance probability out, no generation, the ancestor of Jev's Score primitive. !
 - [MT-Bench](https://arxiv.org/abs/2306.05685) — , "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena". The landmark LLM-as-a-judge paper, named on the launch thread as the layer Jev's score and Noul primitives replace. ![NeurIPS…
 - [NumericJev](https://arxiv.org/abs/2609.28587) — Jev-like LLM numerical decoding with multiway decision trees.
+- [OmniDecisionBench](https://arxiv.org/abs/2611.28924) — Holistic benchmark of multimodal System One decision models: 45 datasets (192,975 records) in five capability families, compared with general vision-language models.
 - [OmniMed-Jev](https://arxiv.org/abs/2610.00381) — Calibrating LVLM confidence for trustworthy medical multimodal decisions via System One.
 - [OneCodeReviewBench](https://arxiv.org/abs/2610.33389) — Benchmark of 1,968 synthetic code-review cases across 12 languages plus YAML with Boolean, categorical, and ordered answers.
 - [Open-Jev on CallScreenBench](https://arxiv.org/abs/2609.23959) — JevLite (Qwen3-4B LoRA label-token readout) for per-turn scam screening: AUROC .974, 64.5 ms, calibrated P(scam).
 - [OpenJev-RLCD](https://arxiv.org/abs/2609.38850) — Working RLCD recipe for reasoning models: proper-score readout then reinforce; selective-prediction gains vs GRPO/SFT.
 - [Outlines](https://arxiv.org/abs/2307.09702) — , "Efficient Guided Generation for Large Language Models". The finite-state-machine guided decoding HN named as the incumbent way to get typed values, which Jev claims to replace. !
+- [PolyRoute](https://arxiv.org/abs/2611.13843) — Twelve-language and code-mixed benchmark for typed-decision routing: 322 native support messages in 12 languages plus 156 code-mixed items, with baselines and a leaderboard.
 - [Predicting What Answer Engines Cite](https://arxiv.org/abs/2610.38090) — Jev, eight open decision models, rerankers and a distilled 4B student as scorers for which pages answer engines cite.
 - [REFLEX with Jev](https://arxiv.org/abs/2609.26532) — Efficient selective control in LLM agents using Jev.
+- [Releasing the Inner Jev](https://arxiv.org/abs/2610.17205) — Paper on letter-logit readouts and a LoRA recipe for open decision models (the Jeff family); introduces the OpenDecisions validation set and DecisionBank training data.
 - [Retriever-Free Retrieval](https://arxiv.org/abs/2610.35868) — Paper on navigating documents with decision models instead of a retriever.
 - [Rewarding Doubt](https://arxiv.org/abs/2503.02623) — , "A Reinforcement Learning Approach to Calibrated Confidence Expression of Large Language Models". Trains confidence expression by RL on the logarithmic scoring rule, an independent rediscovery of the proper-scoring-rule reward RLCD…
 - [RLCR](https://arxiv.org/abs/2507.16806) — , "Beyond Binary Rewards: Training LMs to Reason About Their Uncertainty". Adds a Brier-score reward to RLVR so the model emits calibrated confidence, the closest published relative of TypeSafe's RLCD. ![ICLR…
@@ -1097,6 +1117,7 @@ How these models are measured — including [JevBench](https://jevbench.dev/) �
 - [Same Scores, Different Decisions](https://arxiv.org/abs/2609.27678) — Evaluating JEV and language models for legal document understanding.
 - [SatOps-Decision](https://arxiv.org/abs/2610.38697) — Locally adapted Laya encoder and benchmark for low-latency decisions in satellite communication operations.
 - [SHIFT-JEV](https://arxiv.org/abs/2610.34329) — Monitoring, certified abstention and gain-gated continual adaptation for LLM decision models under distribution shift.
+- [Small Heads, Strong Decisions](https://arxiv.org/abs/2611.15592) — Controlled study training five typed-decision readouts under one protocol; finds backbone size matters more than head complexity, and a 0.5M cosine head matches a larger joint schema head in-domain.
 - [SOMA](https://arxiv.org/abs/2610.26793) — Paper on System One style decision modeling.
 - [System One for Pentest Harnesses](https://arxiv.org/abs/2609.28940) — Jev/Laya as calibrated decision layers (adjudication, severity, agent prune, confirmation) in LLM pentest agents.
 - [System One Models Are Not Better Rerankers](https://arxiv.org/abs/2610.32318) — Paper finding decision finetuning does not beat plain reranker finetuning on the same Qwen backbones.
@@ -1108,9 +1129,11 @@ How these models are measured — including [JevBench](https://jevbench.dev/) �
 - [Typed Decision Models: Early Evidence Audit](https://arxiv.org/abs/2609.32160) — Evidence audit and evaluation checklist for typed decision / System One models.
 - [VideoJev: System One Model for Video Understanding and Interaction](https://arxiv.org/abs/2610.18615) — Paper: candidate-scoring head for temporal grounding and video QA with cached/joint inference across queries.
 - [Visual Jev](https://arxiv.org/abs/2609.25845) — Accurate and efficient decisions from shared visual context.
+- [VisualJevBench](https://arxiv.org/abs/2611.25435) — Benchmark and black-box attacks for visual typed decision models (image-input TDMs).
 - [vLLM](https://arxiv.org/abs/2309.06180) — , "Efficient Memory Management for Large Language Model Serving with PagedAttention". The typesafe-ai GitHub org forked this engine; paged KV cache plus prefix caching is what makes extra questions over one shared state nearly free. !
 - [What Can't Jev Decide?](https://arxiv.org/abs/2610.24929) — Paper probing the limits of Jev-style typed decisions.
 - [When the Top Answer Decides: Gender Bias in Decision Models](https://arxiv.org/abs/2610.39747) — Tests Jev and five open decision models on gender-swapped decisions, BBQ and StereoSet, and shows how confidence gates change the stereotyped share of kept answers.
+- [XDecideBench](https://arxiv.org/abs/2611.01370) — Multilingual benchmark of typed decision models and confidence policies, with nine suites in 122 languages.
 - [Zero-shot Classification as Entailment](https://arxiv.org/abs/1909.00161) — , "Benchmarking Zero-shot Text Classification: Datasets, Evaluation and Entailment Approach". Label set given at inference, an entailment model returns one probability per label, no text generated. ![EMNLP…
 
 ## SDKs & tooling
@@ -1155,6 +1178,7 @@ Clients, MCP servers, skills, and integrations — including TypeSafe’s SDKs. 
 - [jgrep](https://github.com/kyu1204/jgrep) — Semantic grep CLI (`npm install -g jevgrep`) that splits files or git diff hunks into 5–60 line chunks, packs several chunks into one request with a Noul question per chunk, and prints `file:line` hits above a probability threshold with…
 - [ruby\_decision\_model](https://github.com/obie/ruby_decision_model) — Stdlib-lean Ruby client for Noul/Choice/Score decision models via Typesafe or OpenRouter. Project guide.
 - [Spring AI TypeSafe](https://github.com/spring-ai-community/spring-ai-typesafe) — Unofficial Java/Spring AI System One client with JevJudge, guardrail/RAG advisors, and starter (Maven `org.springaicommunity`; distinct from jev-java). Project guide.
+- [DecisionFormer](https://github.com/FrontiersMindAI/decisionformer) — Apache-2.0 library to fine-tune any Hugging Face backbone into a calibrated one-pass decision model and serve /v1/systemone choice, noul and score answers.
 - [pi-typesafe](https://github.com/DevMortimer/pi-typesafe) — Pi extension and library that gives the agent and other extensions one consented, key-managed TypeSafe client with a batched `typesafe_evaluate` tool and offline-testable transport; requests are billable and opt-in per user.
 - [synkora-ai](https://github.com/getsynkora/synkora-ai) — Synkora includes optional TypeSafe client tools for classification, scoring and yes/no judgments.
 - [go-jev](https://github.com/mattn/go-jev) — Go SDK and CLI for TypeSafe Jev: typed decisions (yes/no, choice, score) from a model
@@ -1819,6 +1843,7 @@ Other curated indexes this catalog merges.
 - [NewsJack](https://github.com/elvisun/newsjack) — 1.3K stars — An open-source PR workflow that screens a live news feed for timely brand opportunities. [Source](https://github.com/elvisun/newsjack/tree/092d882fc69912622f620c50eb493afe625f99dc/demos/news-desk-dealer)
 - [Awesome JEV (HeyJunPenn)](https://github.com/heyjunpenn/awesome-jev) — 148 stars — A multilingual, community-maintained catalogue of open-source JEV projects.
 - [Awesome JEV Tools](https://github.com/v-modal/awesome-jev-tools) — 628 stars — A curated directory focused on tools built for JEV and TypeSafe System One.
+- [awesome-decision-models](https://github.com/AnotiaWang/awesome-decision-models) — Curated list of decision models (hosted APIs, open weights, tools and evals), distinct from the same author's awesome-jev list.
 - [Awesome JEV Projects](https://github.com/logicrw/awesome-jev-projects) — A sibling directory aiming at ecosystem breadth with commit-pinned sources, four README languages and a generated site.
 - [Awesome JEV (AnotiaWang)](https://github.com/AnotiaWang/awesome-jev) — 257 stars — A curated list of JEV applications, libraries, and System One resources.
 - [Awesome Jev (kydlikebtc)](https://github.com/kydlikebtc/awesome-jev) — Catalog-driven bilingual awesome list with link checks.
@@ -1841,6 +1866,7 @@ Other curated indexes this catalog merges.
 - [meta-awesome-jev](https://github.com/stefanwebb/meta-awesome-jev) — Awesome list of awesome Jev lists (meta-index).
 - [Awesome RSI](https://github.com/Omni-Scientist/Awesome-RSI) — , Sibling list, systems whose improvement loop modifies itself.
 - [Awesome JEV by TypeSafe](https://github.com/Anil-matcha/awesome-jev-by-typesafe) — 772 stars — An evidence-backed playbook of JEV use cases, patterns, prompts, and starter code.
+- [awesome-jev-papers](https://github.com/xiaohuiyan/awesome-jev-papers) — Curated arXiv index of papers on Jev, System One and typed decision models, with bilingual notes.
 - [#17](https://github.com/MrJev/awesome-jev/issues/17) — ). Two things get mixed up in that question, and they are worth separating.
 - [Awesome Jev Projects (live site)](https://logicrw.github.io/awesome-jev-projects/en) — Searchable English radar UI for logicrw listings.
 - [Awesome Jev Projects (site root)](https://logicrw.github.io/awesome-jev-projects) — Radar home (lang query stripped on normalize); English UI also at /en.

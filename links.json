@@ -1120,6 +1120,16 @@
     ]
   },
   {
+    "url": "https://huggingface.co/Hanno-Labs/bosun-v3.1-1.7b",
+    "title": "Bosun v3.1 1.7B",
+    "description": "Apache-2.0 typed-decision LoRA on Qwen3-1.7B (Clause Logic / Hanno Labs): choice, score and noul via stable decision slots (up to 255 options). Authors report 84.90% accuracy on held-out DecisionBench rows from seen task families, not OOD.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://huggingface.co/ndemirdemir/BranchOne",
     "title": "BranchOne",
     "description": "Apache-2.0 decision model on Qwen3.5-0.8B with LoRA plus a scoring head; scores 2-150 supplied choices from text and an optional image.",
@@ -1360,6 +1370,26 @@
     ]
   },
   {
+    "url": "https://huggingface.co/jgeuter/Jeff-1.1-Large",
+    "title": "Jeff-1.1-Large",
+    "description": "CC-BY-NC-4.0 Jev-style model on Gemma 4 31B with a merged LoRA and a small decision head; optional short reasoning when confidence is low (off by default). Authors report 89.0 OpenDecisions Capability in one pass. Serving: j-geuter/Jeff.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/ZeeoRe/jev-multimodal-qwen3.5-4b",
+    "title": "JEV Multimodal Qwen3.5-4B (ZeeoRe)",
+    "description": "Apache-2.0 Laya-style 4B checkpoint for text, images and visual-only video: choice, noul, score, and a single referred-object box, with no answer tokens.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://huggingface.co/autotrust/JEV-27B",
     "title": "JEV-27B (AutoTrust)",
     "description": "Apache-2.0 Qwen3.8-27B decision model serving System 1 typed probs + System 2 generation from one weights set.",
@@ -1448,6 +1478,16 @@
     "sources": [
       "rupeshpoojary9/awesome-open-system-one",
       "seed-tier"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/cisco-ai/lev-3b",
+    "title": "Lev-3B (Cisco / Splunk)",
+    "description": "Apache-2.0 3B log-analysis decision model on Granite-4.1-3B-Base with a trained pointer head; no answer text. Training code: splunk/lev. Authors report anomaly-detection and ATT&CK parent-technique results in arXiv 2610.38915.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -1598,6 +1638,16 @@
     "subsection": "Models & weights",
     "sources": [
       "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/Tokz-labs/OpenDecision-Large",
+    "title": "OpenDecision-Large (Tokz Labs)",
+    "description": "Apache-2.0 434M encoder that returns a probability for every caller-defined option (cross-encoder; a packed variant is cheaper). Code: tokz-labs/OpenDecision. Authors report macro-F1 averages on a public classification suite.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -1831,6 +1881,16 @@
     ]
   },
   {
+    "url": "https://huggingface.co/turion-ai/turion-jev-31b",
+    "title": "Turion Jev 31B",
+    "description": "Apache-2.0 Gemma 4 31B-it decision model: choice, yes/no and 0-5 score questions with per-option probabilities in one pass. Also 9B/4B/2B/0.8B checkpoints. Maintainers report Decision Index 0.4.1 Full 70.47 on private tests (19 Nov 2026).",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://huggingface.co/markrussinovich/venn-1",
     "title": "venn-1",
     "description": "Venn's 3.15 MB generic decision head over google/embeddinggemma-2 (research preview).",
@@ -1878,6 +1938,16 @@
     "subsection": "Models & weights",
     "sources": [
       "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://github.com/mode-io/vllm-jev",
+    "title": "vllm-jev",
+    "description": "Apache-2.0 native vLLM serving for Jev-style decision models on Linux and Apple Silicon (experimental Windows CPU), with shared-prefix reuse for prefill.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Runtimes, ports & servers",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -2017,6 +2087,16 @@
     ]
   },
   {
+    "url": "https://github.com/j-geuter/Jeff",
+    "title": "Jeff (serving)",
+    "description": "Apache-2.0 self-hosted server and training code for the Jeff family (Gemma and Qwen backbones): System One request format as used by JevBench, Docker, and optional reasoning.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Runtimes, ports & servers",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://github.com/ankit-aglawe/tinyjev",
     "title": "tinyjev",
     "description": "Tiny offline Jev-like Choice/Score/Noul model (MLX or PyTorch) with calibrated probs; System One compatible.",
@@ -2085,6 +2165,16 @@
     "subsection": "Runtimes, ports & servers",
     "sources": [
       "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/vllm-sr/d3-flash",
+    "title": "d3-flash (vLLM Semantic Router)",
+    "description": "Apache-2.0 8.39B multimodal Decision 3.0 model (text or JSON, images and video): choice, yes/no and score probabilities in one call; smaller sibling of d3-ultra.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Runtimes, ports & servers",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -2335,6 +2425,16 @@
     "subsection": "Adapters & logit readers",
     "sources": [
       "kydlikebtc/awesome-jev"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/mx297/EO-Jev",
+    "title": "EO-Jev",
+    "description": "Apache-2.0 Earth-observation decision model: d3-flash (8.4B) with merged LoRA adapters for satellite and aerial images; probabilities in one pass. Code: mbzuai-oryx/EO-Jev. Authors report gains on held-out EO settings (arXiv 2611.03371).",
+    "category": "Open-source / local alternatives",
+    "subsection": "Adapters & logit readers",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -4033,6 +4133,16 @@
     "subsection": "Browser, computer use & OS",
     "sources": [
       "MrJev/awesome-jev"
+    ]
+  },
+  {
+    "url": "https://github.com/buer2233/jev-ui-test",
+    "title": "jev-ui-test",
+    "description": "MIT computer-use UI test framework that scores candidate on-screen elements with a Jev decision model instead of generating the next action; pytest plus Allure, with a one-line case format.",
+    "category": "Use cases",
+    "subsection": "Browser, computer use & OS",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -7085,6 +7195,36 @@
     ]
   },
   {
+    "url": "https://huggingface.co/blog/decision",
+    "title": "Decision Models in Hugging Face",
+    "description": "Official Hugging Face blog (10 Nov 2026) on the decision-model interface (choice, score, noul) and Transformers support via DecisionPipeline, AutoModelForDecision and DecisionConfig.",
+    "category": "Docs & essays",
+    "subsection": "",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/blog/Hanno-Labs/decisionbench-bosun-v3-1",
+    "title": "DecisionBench and Bosun v3.1 (Hanno Labs)",
+    "description": "Hanno Labs post introducing their DecisionBench suite, Bosun v3.1 open decision models, and a Jev-compatible server; results are author-reported on held-out rows from seen task families.",
+    "category": "Docs & essays",
+    "subsection": "",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/blog/FrontiersMind/decisionformer",
+    "title": "DecisionFormer (blog)",
+    "description": "FrontiersMind post (26 Oct 2026) announcing DecisionFormer, an Apache-2.0 library to fine-tune, load and serve calibrated one-pass decision models (full, LoRA or QLoRA).",
+    "category": "Docs & essays",
+    "subsection": "",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://navinpai.github.io/decoding-jev",
     "title": "Decoding Jev",
     "description": "Independent walkthrough of architecture, inference, and RLCD evidence status.",
@@ -8779,6 +8919,16 @@
     ]
   },
   {
+    "url": "https://huggingface.co/datasets/jgeuter/DecisionBank",
+    "title": "DecisionBank",
+    "description": "Mixed-license training set of 624,517 Jev-style decisions with per-option target probabilities (261,561-row subset used for Jeff-1.1).",
+    "category": "Evals & papers",
+    "subsection": "Typed-decision benchmarks",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://huggingface.co/datasets/akhilaaa3/decision-bench",
     "title": "DecisionBench",
     "description": "Public typed-decision eval set used with Jev-Omni (scenarios → questions with option probabilities).",
@@ -8968,6 +9118,16 @@
     "sources": [
       "OmniJev/awesome-jev-gallery",
       "kydlikebtc/awesome-jev"
+    ]
+  },
+  {
+    "url": "https://huggingface.co/datasets/jgeuter/OpenDecisions",
+    "title": "OpenDecisions",
+    "description": "CC-BY-SA-4.0 validation set of 2,352 Jev-style choice, yes/no and score decisions, composed like JevBench v1.6 but with no JevBench items; includes a Capability scorer. Not for training.",
+    "category": "Evals & papers",
+    "subsection": "Typed-decision benchmarks",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -9271,6 +9431,16 @@
     "subsection": "Papers",
     "sources": [
       "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.03371",
+    "title": "EO-Jev (paper)",
+    "description": "Paper behind EO-Jev: adapting a multimodal decision model to Earth observation, with calibrated probabilities over candidate answers in one forward pass.",
+    "category": "Evals & papers",
+    "subsection": "Papers",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -9654,6 +9824,16 @@
     ]
   },
   {
+    "url": "https://arxiv.org/abs/2611.28924",
+    "title": "OmniDecisionBench",
+    "description": "Holistic benchmark of multimodal System One decision models: 45 datasets (192,975 records) in five capability families, compared with general vision-language models.",
+    "category": "Evals & papers",
+    "subsection": "Papers",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://arxiv.org/abs/2610.00381",
     "title": "OmniMed-Jev",
     "description": "Calibrating LVLM confidence for trustworthy medical multimodal decisions via System One.",
@@ -9704,6 +9884,16 @@
     ]
   },
   {
+    "url": "https://arxiv.org/abs/2611.13843",
+    "title": "PolyRoute",
+    "description": "Twelve-language and code-mixed benchmark for typed-decision routing: 322 native support messages in 12 languages plus 156 code-mixed items, with baselines and a leaderboard.",
+    "category": "Evals & papers",
+    "subsection": "Papers",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://arxiv.org/abs/2610.38090",
     "title": "Predicting What Answer Engines Cite",
     "description": "Jev, eight open decision models, rerankers and a distilled 4B student as scorers for which pages answer engines cite.",
@@ -9721,6 +9911,16 @@
     "subsection": "Papers",
     "sources": [
       "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2610.17205",
+    "title": "Releasing the Inner Jev",
+    "description": "Paper on letter-logit readouts and a LoRA recipe for open decision models (the Jeff family); introduces the OpenDecisions validation set and DecisionBank training data.",
+    "category": "Evals & papers",
+    "subsection": "Papers",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -9801,6 +10001,16 @@
     "subsection": "Papers",
     "sources": [
       "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.15592",
+    "title": "Small Heads, Strong Decisions",
+    "description": "Controlled study training five typed-decision readouts under one protocol; finds backbone size matters more than head complexity, and a 0.5M cosine head matches a larger joint schema head in-domain.",
+    "category": "Evals & papers",
+    "subsection": "Papers",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -9914,6 +10124,16 @@
     ]
   },
   {
+    "url": "https://arxiv.org/abs/2611.25435",
+    "title": "VisualJevBench",
+    "description": "Benchmark and black-box attacks for visual typed decision models (image-input TDMs).",
+    "category": "Evals & papers",
+    "subsection": "Papers",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://arxiv.org/abs/2309.06180",
     "title": "vLLM",
     "description": ", \"Efficient Memory Management for Large Language Model Serving with PagedAttention\". The typesafe-ai GitHub org forked this engine; paged KV cache plus prefix caching is what makes extra questions over one shared state nearly free. !",
@@ -9941,6 +10161,16 @@
     "subsection": "Papers",
     "sources": [
       "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.01370",
+    "title": "XDecideBench",
+    "description": "Multilingual benchmark of typed decision models and confidence policies, with nine suites in 122 languages.",
+    "category": "Evals & papers",
+    "subsection": "Papers",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -10330,6 +10560,16 @@
     "subsection": "Community SDKs & clients",
     "sources": [
       "AppitStudio/awesome-jev"
+    ]
+  },
+  {
+    "url": "https://github.com/FrontiersMindAI/decisionformer",
+    "title": "DecisionFormer",
+    "description": "Apache-2.0 library to fine-tune any Hugging Face backbone into a calibrated one-pass decision model and serve /v1/systemone choice, noul and score answers.",
+    "category": "SDKs & tooling",
+    "subsection": "Community SDKs & clients",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
@@ -17231,6 +17471,16 @@
     ]
   },
   {
+    "url": "https://github.com/AnotiaWang/awesome-decision-models",
+    "title": "awesome-decision-models",
+    "description": "Curated list of decision models (hosted APIs, open weights, tools and evals), distinct from the same author's awesome-jev list.",
+    "category": "Awesome lists & indexes",
+    "subsection": "",
+    "sources": [
+      "seed-sweep"
+    ]
+  },
+  {
     "url": "https://github.com/logicrw/awesome-jev-projects",
     "title": "Awesome JEV Projects",
     "description": "A sibling directory aiming at ecosystem breadth with commit-pinned sources, four README languages and a generated site.",
@@ -17463,6 +17713,16 @@
     "sources": [
       "BeatAPI/awesome-jev",
       "MrJev/awesome-jev"
+    ]
+  },
+  {
+    "url": "https://github.com/xiaohuiyan/awesome-jev-papers",
+    "title": "awesome-jev-papers",
+    "description": "Curated arXiv index of papers on Jev, System One and typed decision models, with bilingual notes.",
+    "category": "Awesome lists & indexes",
+    "subsection": "",
+    "sources": [
+      "seed-sweep"
     ]
   },
   {
