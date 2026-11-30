@@ -1210,6 +1210,16 @@
     ]
   },
   {
+    "url": "https://huggingface.co/siddiVinayaka/Cortex-System-One",
+    "title": "Cortex-System-One",
+    "description": "0.57B typed-decision model with Choice, Noul and Score heads. Author reports 45.04% task average on S1MB Typed Decisions (#2 in Sub-1B) and about 50 ms per decision on a T4.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Models & weights",
+    "sources": [
+      "seed-x-scan"
+    ]
+  },
+  {
     "url": "https://huggingface.co/cribl-ai/cribl-decision-2-4B",
     "title": "Cribl Decision 2",
     "description": "Cribl's 4B decision model on Qwen3.5-4B for IT, security and telemetry questions (log type, suspicious events, severity); Apache-2.0, with a 0.8B mini.",
@@ -14604,6 +14614,16 @@
     "subsection": "Other tooling",
     "sources": [
       "AppitStudio/awesome-jev"
+    ]
+  },
+  {
+    "url": "https://github.com/peterfriese/system-one-foundation-models",
+    "title": "system-one-foundation-models",
+    "description": "Swift 6 bridge that plugs Jev (System One decisions) into Apple's Foundation Models framework.",
+    "category": "SDKs & tooling",
+    "subsection": "Other tooling",
+    "sources": [
+      "seed-x-scan"
     ]
   },
   {

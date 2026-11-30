@@ -1000,6 +1000,8 @@ SEEDS = [
 ('https://github.com/loofare/pi-autothink','pi-autothink',"MIT single-file extension for the pi coding agent that scores each message with Jev (0-5) and sets the model's thinking level accordingly.",'SDKs & tooling','seed-x-scan'),
 ('https://github.com/da22le123/simflick','simflick',"MIT iOS-simulator UI driver for AI agents: an injected library reads the screen in ~25 ms and a Jev-driven CLI taps through apps toward a goal.",'Use cases','seed-x-scan'),
 
+("https://huggingface.co/siddiVinayaka/Cortex-System-One","Cortex-System-One","0.57B typed-decision model with Choice, Noul and Score heads. Author reports 45.04% task average on S1MB Typed Decisions (#2 in Sub-1B) and about 50 ms per decision on a T4.",CAT_OS,"seed-x-scan"),
+("https://github.com/peterfriese/system-one-foundation-models","system-one-foundation-models","Swift 6 bridge that plugs Jev (System One decisions) into Apple's Foundation Models framework.",'SDKs & tooling',"seed-x-scan"),
 ]
 
 INGEST_DATE = "2026-10-03 PT"
