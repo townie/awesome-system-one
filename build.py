@@ -1002,6 +1002,7 @@ SEEDS = [
 
 ("https://huggingface.co/siddiVinayaka/Cortex-System-One","Cortex-System-One","0.57B typed-decision model with Choice, Noul and Score heads. Author reports 45.04% task average on S1MB Typed Decisions (#2 in Sub-1B) and about 50 ms per decision on a T4.",CAT_OS,"seed-x-scan"),
 ("https://github.com/peterfriese/system-one-foundation-models","system-one-foundation-models","Swift 6 bridge that plugs Jev (System One decisions) into Apple's Foundation Models framework.",'SDKs & tooling',"seed-x-scan"),
+("https://github.com/sqwishai/ippon","ippon","Mac runtime for open decision models (Python/Rust, Metal, MCP); author reports about 15 ms for a 100-token text on an M5 Pro, with no PyTorch or cloud API.",'SDKs & tooling',"seed-x-scan"),
 ]
 
 INGEST_DATE = "2026-10-03 PT"

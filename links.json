@@ -11838,6 +11838,16 @@
     ]
   },
   {
+    "url": "https://github.com/sqwishai/ippon",
+    "title": "ippon",
+    "description": "Mac runtime for open decision models (Python/Rust, Metal, MCP); author reports about 15 ms for a 100-token text on an M5 Pro, with no PyTorch or cloud API.",
+    "category": "SDKs & tooling",
+    "subsection": "MCP, skills & agent plugins",
+    "sources": [
+      "seed-x-scan"
+    ]
+  },
+  {
     "url": "https://github.com/EliaAlberti/jev-rules",
     "title": "jev-rules",
     "description": "Selects Claude Code project rules and map documents with Jev judgments over prompts and file paths, with session caching and fallback context. Project guide.",
