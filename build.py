@@ -1003,6 +1003,8 @@ SEEDS = [
 ("https://huggingface.co/siddiVinayaka/Cortex-System-One","Cortex-System-One","0.57B typed-decision model with Choice, Noul and Score heads. Author reports 45.04% task average on S1MB Typed Decisions (#2 in Sub-1B) and about 50 ms per decision on a T4.",CAT_OS,"seed-x-scan"),
 ("https://github.com/peterfriese/system-one-foundation-models","system-one-foundation-models","Swift 6 bridge that plugs Jev (System One decisions) into Apple's Foundation Models framework.",'SDKs & tooling',"seed-x-scan"),
 ("https://github.com/sqwishai/ippon","ippon","Mac runtime for open decision models (Python/Rust, Metal, MCP); author reports about 15 ms for a 100-token text on an M5 Pro, with no PyTorch or cloud API.",'SDKs & tooling',"seed-x-scan"),
+("https://arxiv.org/abs/2611.38709","Fast Decisions, Hidden Risks (System One app security)","Measurement study of 1,359 vulnerabilities across 523 System One model applications (Jev and others): vulnerability landscape, root causes and mitigation practices (arXiv 2611.38709).",CAT_EVALS,"seed-x-scan"),
+("https://www.eventum.ai/jev-builds/contract-clause-filter","Jev contract clause filter (Eventum)","Build log: Jev screens clauses of 53 CUAD license agreements before an expensive model; at a cutoff aimed at losing 1% of marked provisions it skipped 31.5% of clauses (lost 4 of 378). Builder-reported.",CAT_DOCS,"seed-x-scan"),
 ]
 
 INGEST_DATE = "2026-10-03 PT"

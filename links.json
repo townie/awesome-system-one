@@ -7536,6 +7536,16 @@
     ]
   },
   {
+    "url": "https://eventum.ai/jev-builds/contract-clause-filter",
+    "title": "Jev contract clause filter (Eventum)",
+    "description": "Build log: Jev screens clauses of 53 CUAD license agreements before an expensive model; at a cutoff aimed at losing 1% of marked provisions it skipped 31.5% of clauses (lost 4 of 378). Builder-reported.",
+    "category": "Docs & essays",
+    "subsection": "",
+    "sources": [
+      "seed-x-scan"
+    ]
+  },
+  {
     "url": "https://forbes.com/sites/josipamajic/2026/09/19/jev-cuts-ai-decision-costs-100x-and-vercel-cloudflare-rushed-to-add-it",
     "title": "Jev Cuts AI Decision Costs 100x And Vercel, Cloudflare Rushed To Add It",
     "description": "Mainstream coverage of the launch and the speed with which gateways added support.",
@@ -9457,6 +9467,16 @@
     "url": "https://arxiv.org/abs/2609.37647",
     "title": "Evaluating and Benchmarking the System One Model Jev",
     "description": "Independent benchmark evaluation of TypeSafe Jev as a System One model.",
+    "category": "Evals & papers",
+    "subsection": "Papers",
+    "sources": [
+      "seed-x-scan"
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.38709",
+    "title": "Fast Decisions, Hidden Risks (System One app security)",
+    "description": "Measurement study of 1,359 vulnerabilities across 523 System One model applications (Jev and others): vulnerability landscape, root causes and mitigation practices (arXiv 2611.38709).",
     "category": "Evals & papers",
     "subsection": "Papers",
     "sources": [
