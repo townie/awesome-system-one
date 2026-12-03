@@ -321,6 +321,7 @@ Run Jev-style `Choice` / `Score` / `Noul` locally: open models, MLX and Core ML 
 - [Kev family release](https://github.com/jaredpalmer/kev/releases/tag/kev-family) — Packaged Kev-0.8B / 4B / 9B adapters + heads on Qwen3.5 with locked-test numbers and checksums.
 - [openjev (AlexWortega)](https://huggingface.co/AlexWortega/openjev) — Qwen3.5 NLI/cross-encoder Jev-style models (0.8B–4B, MoE) with typed-decision adapter and public JevBench numbers.
 - [Parallel Constrained Decision Engine](https://huggingface.co/spaces/drinkmoonshine/parallel-constrained-decoding) — , Live demo of the Qwen-2.5-1B-RLCD approach: KV-cache broadcast, logit slicing per candidate, 100 percent schema validity.…
+- [PRISM-4B-v1.0](https://huggingface.co/millsydotdev/PRISM-4B-v1.0) — Qwen3.5-4B fine-tune with decision-head adapters that scores probability distributions over choice rubrics, boolean queries and classifiers; trained on LocalLLaMA/typed-decisions plus other sets. Author-reported metrics.
 - [Qwen-2.5-1B-RLCD](https://huggingface.co/harshatheg/Qwen-2.5-1B-RLCD) — , Qwen2.5-1.5B fine-tune plus parallel constrained decoding; all schema fields scored in one broadcast prefill, 5.6x to 7x faster on Apple Silicon.…
 - [simplejev.ai](https://simplejev.ai) — Hosted/open library giving HF models Jev-style structured decision output.
 - [THX-02 (HAL-X AI)](https://huggingface.co/HAL-X-AI/THX-02) — HAL-X AI's 4.5B open multimodal thinking decision model: returns probabilities over supplied options and reasons only when a decision needs it (60M adapter); Apache-2.0, with ModelScope weights and a hosted API.
@@ -865,6 +866,7 @@ Explainers, launch coverage, TypeSafe concept pages, and background reading.
 - [Jev contract clause filter (Eventum)](https://eventum.ai/jev-builds/contract-clause-filter) — Build log: Jev screens clauses of 53 CUAD license agreements before an expensive model; at a cutoff aimed at losing 1% of marked provisions it skipped 31.5% of clauses (lost 4 of 378). Builder-reported.
 - [Jev Cuts AI Decision Costs 100x And Vercel, Cloudflare Rushed To Add It](https://forbes.com/sites/josipamajic/2026/09/19/jev-cuts-ai-decision-costs-100x-and-vercel-cloudflare-rushed-to-add-it) — Mainstream coverage of the launch and the speed with which gateways added support.
 - [Jev Explained: How to Add Fast, Typed Decisions to an AI Agent](https://aihubmix.com/blog/jev-explained-how-to-add-fast-typed-decisions-to-an-ai-agent) — A third-party explainer with a useful architecture sketch and an unusually honest list of cases where you should not use a decision model.
+- [Jev knowledge-drift judge (Eventum)](https://eventum.ai/jev-builds/knowledge-drift-judge) — Build log: Jev judges whether edited docs still support stored facts on 172 hand-labeled cases; at confidence 0.85+ it decided 37% alone and was right on 91%, and as a first pass before an LLM judge cut cost for two of three judges.…
 - [Jev primitives tutorial](https://learnjev.com/tutorials/three-primitives) — Learn Jev walkthrough of Noul, Choice, and Score with code.
 - [Jev Typewriter launch post](https://x.com/stevekrouse/status/2100287368221659289) — Steve Krouse's playable 16-judgment demo and video.
 - [Jev vs auto-regressive LLMs vs MDLM](https://lilting.ch/en/articles/typesafe-ai-jev-system-one-model) — , Technical comparison of Jev's single-pass sampler with token-by-token decoding and masked diffusion.…
@@ -1833,6 +1835,7 @@ Clients, MCP servers, skills, and integrations — including TypeSafe’s SDKs. 
 - [Tripwire](https://github.com/anuran-de/tripwire) — Streaming proxy that trips on partial LLM output and can abort upstream mid-flight, with TypeSafe Jev or a heuristic detector. Project guide.
 - [TypeSafe models in Pydantic AI](https://pydantic.dev/docs/ai/models/typesafe) — First-party Pydantic AI support: an Agent with output_type=bool over the typesafe:jev-latest model string.
 - [TypeSafe pass-through on LiteLLM](https://docs.litellm.ai/docs/pass_through/typesafe) — Proxy Jev through LiteLLM for unified keys and cost tracking, with any path under /typesafe/ passed straight through.
+- [vLLM Semantic Router v0.5 Ariadne](https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release) — Release post: one decision model returns typed probabilities (choice, yes/no, score, set) that drive routing, guards and judges inside the Router.
 
 ## Awesome lists & indexes
 

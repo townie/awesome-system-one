@@ -2489,6 +2489,16 @@
     ]
   },
   {
+    "url": "https://huggingface.co/millsydotdev/PRISM-4B-v1.0",
+    "title": "PRISM-4B-v1.0",
+    "description": "Qwen3.5-4B fine-tune with decision-head adapters that scores probability distributions over choice rubrics, boolean queries and classifiers; trained on LocalLLaMA/typed-decisions plus other sets. Author-reported metrics.",
+    "category": "Open-source / local alternatives",
+    "subsection": "Adapters & logit readers",
+    "sources": [
+      "seed-x-scan"
+    ]
+  },
+  {
     "url": "https://huggingface.co/harshatheg/Qwen-2.5-1B-RLCD",
     "title": "Qwen-2.5-1B-RLCD",
     "description": ", Qwen2.5-1.5B fine-tune plus parallel constrained decoding; all schema fields scored in one broadcast prefill, 5.6x to 7x faster on Apple Silicon.…",
@@ -7563,6 +7573,16 @@
     "subsection": "",
     "sources": [
       "kydlikebtc/awesome-jev"
+    ]
+  },
+  {
+    "url": "https://eventum.ai/jev-builds/knowledge-drift-judge",
+    "title": "Jev knowledge-drift judge (Eventum)",
+    "description": "Build log: Jev judges whether edited docs still support stored facts on 172 hand-labeled cases; at confidence 0.85+ it decided 37% alone and was right on 91%, and as a first pass before an LLM judge cut cost for two of three judges.…",
+    "category": "Docs & essays",
+    "subsection": "",
+    "sources": [
+      "seed-x-scan"
     ]
   },
   {
@@ -17401,6 +17421,16 @@
     "subsection": "Other tooling",
     "sources": [
       "kydlikebtc/awesome-jev"
+    ]
+  },
+  {
+    "url": "https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release",
+    "title": "vLLM Semantic Router v0.5 Ariadne",
+    "description": "Release post: one decision model returns typed probabilities (choice, yes/no, score, set) that drive routing, guards and judges inside the Router.",
+    "category": "SDKs & tooling",
+    "subsection": "Other tooling",
+    "sources": [
+      "seed-x-scan"
     ]
   },
   {

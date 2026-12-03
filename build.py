@@ -1005,6 +1005,9 @@ SEEDS = [
 ("https://github.com/sqwishai/ippon","ippon","Mac runtime for open decision models (Python/Rust, Metal, MCP); author reports about 15 ms for a 100-token text on an M5 Pro, with no PyTorch or cloud API.",'SDKs & tooling',"seed-x-scan"),
 ("https://arxiv.org/abs/2611.38709","Fast Decisions, Hidden Risks (System One app security)","Measurement study of 1,359 vulnerabilities across 523 System One model applications (Jev and others): vulnerability landscape, root causes and mitigation practices (arXiv 2611.38709).",CAT_EVALS,"seed-x-scan"),
 ("https://www.eventum.ai/jev-builds/contract-clause-filter","Jev contract clause filter (Eventum)","Build log: Jev screens clauses of 53 CUAD license agreements before an expensive model; at a cutoff aimed at losing 1% of marked provisions it skipped 31.5% of clauses (lost 4 of 378). Builder-reported.",CAT_DOCS,"seed-x-scan"),
+("https://huggingface.co/millsydotdev/PRISM-4B-v1.0","PRISM-4B-v1.0","Qwen3.5-4B fine-tune with decision-head adapters that scores probability distributions over choice rubrics, boolean queries and classifiers; trained on LocalLLaMA/typed-decisions plus other sets. Author-reported metrics.",CAT_OS,"seed-x-scan"),
+("https://www.eventum.ai/jev-builds/knowledge-drift-judge","Jev knowledge-drift judge (Eventum)","Build log: Jev judges whether edited docs still support stored facts on 172 hand-labeled cases; at confidence 0.85+ it decided 37% alone and was right on 91%, and as a first pass before an LLM judge cut cost for two of three judges. Builder-reported.",CAT_DOCS,"seed-x-scan"),
+("https://vllm.ai/blog/2026-12-02-v0.5-vllm-sr-ariadne-release","vLLM Semantic Router v0.5 Ariadne","Release post: one decision model returns typed probabilities (choice, yes/no, score, set) that drive routing, guards and judges inside the Router.",CAT_SDKS,"seed-x-scan"),
 ]
 
 INGEST_DATE = "2026-10-03 PT"
